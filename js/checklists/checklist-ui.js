@@ -190,6 +190,7 @@ function createAddChecklistSection(cardId, onRefreshModal) {
 
   const input = createElement('input', 'form-input');
   input.type = 'text';
+  input.name = 'checklistTitle';
   input.placeholder = 'New checklist title...';
   input.required = true;
 

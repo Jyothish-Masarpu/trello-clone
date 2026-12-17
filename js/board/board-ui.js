@@ -24,6 +24,7 @@ function createAddListBox(onCreateList) {
   const form = createElement('form', 'inline-form hidden');
   const listNameInput = createElement('input', 'text-input');
   listNameInput.type = 'text';
+  listNameInput.name = 'listName';
   listNameInput.placeholder = 'Enter list name...';
 
   const formActions = createElement('div', 'form-actions');

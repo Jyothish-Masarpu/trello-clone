@@ -7,6 +7,7 @@ function createRenameListForm(list, onRenameList, onCancel) {
   const form = createElement('form', 'inline-form');
   const listNameInput = createElement('input', 'text-input');
   listNameInput.type = 'text';
+  listNameInput.name = 'renameList';
   listNameInput.value = list.name;
 
   let isFinished = false;
@@ -65,6 +66,7 @@ function createAddCardSection(listId, onCreateCard) {
   const form = createElement('form', 'inline-form hidden');
   const cardTitleInput = createElement('input', 'text-input');
   cardTitleInput.type = 'text';
+  cardTitleInput.name = 'cardTitle';
   cardTitleInput.placeholder = 'Enter card title...';
 
   const formActions = createElement('div', 'form-actions');

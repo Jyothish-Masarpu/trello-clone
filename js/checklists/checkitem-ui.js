@@ -13,6 +13,7 @@ export function createRenameForm(initialText, onSave, onCancel) {
 
   const input = createElement('input', 'form-input');
   input.type = 'text';
+  input.name = 'renameItem';
   input.value = initialText;
   input.required = true;
 
@@ -75,6 +76,7 @@ export function createCheckItemRow(cardId, checklistId, item, onRefreshModal) {
 
   const checkbox = createElement('input');
   checkbox.type = 'checkbox';
+  checkbox.name = `checkitem-${item.id}`;
   checkbox.checked = isCompleted;
 
   const textSpan = createElement('span', '', item.name);
@@ -172,6 +174,7 @@ export function createAddCheckItemForm(checklistId, onRefreshModal) {
 
   const input = createElement('input', 'form-input');
   input.type = 'text';
+  input.name = 'checkItemTitle';
   input.placeholder = 'Add an item...';
   input.required = true;
 
