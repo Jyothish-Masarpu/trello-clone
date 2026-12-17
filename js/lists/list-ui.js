@@ -78,9 +78,10 @@ function createAddCardSection(listId, onCreateCard) {
   const cancelButton = createElement(
     'button',
     'button secondary-button small-button',
-    'Cancel',
+    '×',
   );
   cancelButton.type = 'button';
+  cancelButton.title = 'Cancel';
 
   formActions.appendChild(addButton);
   formActions.appendChild(cancelButton);
