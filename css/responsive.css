@@ -1,0 +1,39 @@
+/* Mobile screens: horizontal swiping row like Trello */
+@media (max-width: 576px) {
+  .app-header {
+    padding: 0.75rem 1rem;
+  }
+
+  .board-title {
+    font-size: 1.1rem;
+  }
+
+  .board-workspace {
+    padding: 0.75rem 1rem;
+    overflow-x: auto;
+    scroll-snap-type: x proximity;
+    scroll-padding-left: 1rem;
+  }
+
+  .board-lists {
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 0.75rem;
+  }
+
+  .list-column,
+  .add-list-box {
+    flex: 0 0 16.5rem;
+    scroll-snap-align: start;
+  }
+
+  .list-header,
+  .checklist-header,
+  .checkitem-row {
+    flex-wrap: wrap;
+  }
+
+  .modal-box {
+    padding: 1rem;
+  }
+}
