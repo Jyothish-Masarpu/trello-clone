@@ -1,0 +1,171 @@
+/* Main board area below the header */
+.board-workspace {
+  flex: 1;
+  padding: 1.25rem 1.5rem;
+  overflow-x: auto;
+}
+
+/* Single horizontal row of list columns */
+.board-lists {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+  width: max-content;
+}
+
+/* Loading or error status message */
+.board-message {
+  background-color: #101204;
+  color: #b6c2cf;
+  border: 0.0625rem solid rgba(255, 255, 255, 0.12);
+  border-radius: 0.65rem;
+  padding: 1rem 1.25rem;
+}
+
+/* Single list column (Trello dark list) */
+.list-column {
+  flex: 0 0 17.5rem;
+  background-color: #101204;
+  color: #b6c2cf;
+  border-radius: 0.75rem;
+  padding: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  box-shadow: 0 0.25rem 0.75rem rgba(0, 0, 0, 0.35);
+}
+
+.list-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.15rem 0.25rem;
+}
+
+.list-title {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #dcdfe4;
+  word-break: break-word;
+}
+
+.list-actions {
+  display: flex;
+  gap: 0.3rem;
+  flex-shrink: 0;
+}
+
+/* Container for cards inside a list */
+.list-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.empty-message {
+  font-size: 0.82rem;
+  color: #8c9bab;
+  padding: 0.15rem 0.25rem;
+}
+
+/* Single card box (Trello dark card) */
+.card-item {
+  background-color: #22272b;
+  color: #b6c2cf;
+  border: 0.0625rem solid transparent;
+  border-radius: 0.5rem;
+  padding: 0.6rem 0.75rem;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.5rem;
+  cursor: pointer;
+  box-shadow: 0 0.0625rem 0.125rem rgba(0, 0, 0, 0.4);
+  transition:
+    background-color 0.12s ease,
+    border-color 0.12s ease;
+}
+
+.card-item:hover {
+  background-color: #282e33;
+  border-color: #579dff;
+}
+
+.card-title {
+  font-size: 0.88rem;
+  color: #b6c2cf;
+  word-break: break-word;
+  line-height: 1.4;
+}
+
+/* Translucent "+ Add another list" box */
+.add-list-box {
+  flex: 0 0 17.5rem;
+  background-color: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(4px);
+  border-radius: 0.75rem;
+  padding: 0.65rem;
+}
+
+/* Solid dark background when the Add List form is open (matches Trello) */
+.add-list-box.active {
+  background-color: #101204;
+  backdrop-filter: none;
+  box-shadow: 0 0.25rem 0.75rem rgba(0, 0, 0, 0.35);
+}
+
+/* Only the "+ Add another list" trigger button should be full-width */
+.add-list-box > .secondary-button {
+  color: #ffffff;
+  width: 100%;
+  text-align: left;
+}
+
+.add-list-box > .secondary-button:hover {
+  background-color: rgba(255, 255, 255, 0.14);
+}
+
+.form-actions .button {
+  white-space: nowrap;
+}
+
+/* Inline form for adding and renaming items */
+.inline-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  width: 100%;
+}
+
+.inline-form.hidden {
+  display: none;
+}
+
+.text-input,
+.form-input {
+  width: 100%;
+  padding: 0.45rem 0.6rem;
+  border: 0.0625rem solid #38414a;
+  border-radius: 0.4rem;
+  background-color: #22272b;
+  color: #dcdfe4;
+  font-size: 0.875rem;
+}
+
+.text-input::placeholder,
+.form-input::placeholder {
+  color: #8c9bab;
+}
+
+.text-input:focus,
+.form-input:focus {
+  outline: 0.125rem solid #579dff;
+  border-color: transparent;
+}
+
+.form-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
