@@ -115,12 +115,12 @@ function applyBoardBackground(board) {
     document.body.style.backgroundSize = 'cover';
     document.body.style.backgroundPosition = 'center';
     document.body.style.backgroundAttachment = 'fixed';
-    document.body.style.backgroundColor = prefs.backgroundColor || '#eef3f0';
+    document.body.style.backgroundColor = prefs.backgroundColor || '#1d2125';
   } else if (prefs.backgroundColor) {
     document.body.style.backgroundImage = 'none';
     document.body.style.backgroundColor = prefs.backgroundColor;
   } else {
     document.body.style.backgroundImage = 'none';
-    document.body.style.backgroundColor = '#eef3f0';
+    document.body.style.backgroundColor = '#1d2125';
   }
 }
