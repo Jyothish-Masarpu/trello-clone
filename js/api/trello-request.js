@@ -24,5 +24,3 @@ export async function trelloRequest(endpoint, method = 'GET') {
     throw error; // Re-throw so app.js / checklist-ui.js can show the error to the user
   }
 }
-
-// 6b22b7a1f696eba1407c6d92
