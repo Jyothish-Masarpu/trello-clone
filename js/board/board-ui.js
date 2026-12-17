@@ -24,38 +24,41 @@ function createAddListBox(onCreateList) {
   const form = createElement('form', 'inline-form hidden');
   const listNameInput = createElement('input', 'text-input');
   listNameInput.type = 'text';
-  listNameInput.placeholder = 'Enter list title...';
+  listNameInput.placeholder = 'Enter list name...';
 
   const formActions = createElement('div', 'form-actions');
   const addButton = createElement(
     'button',
     'button primary-button small-button',
-    'Add List',
+    'Add list',
   );
   addButton.type = 'submit';
 
   const cancelButton = createElement(
     'button',
     'button secondary-button small-button',
-    'Cancel',
+    '×',
   );
   cancelButton.type = 'button';
+  cancelButton.title = 'Cancel';
 
   formActions.appendChild(addButton);
   formActions.appendChild(cancelButton);
   form.appendChild(listNameInput);
   form.appendChild(formActions);
 
-  // Show the form when the button is clicked
+  // Show the form and switch box to dark list styling
   openFormButton.addEventListener('click', () => {
+    addListBox.classList.add('active');
     openFormButton.classList.add('hidden');
     form.classList.remove('hidden');
     listNameInput.focus();
   });
 
-  // Hide the form when Cancel is clicked
+  // Hide the form and restore translucent box
   cancelButton.addEventListener('click', () => {
     listNameInput.value = '';
+    addListBox.classList.remove('active');
     form.classList.add('hidden');
     openFormButton.classList.remove('hidden');
   });
@@ -76,7 +79,7 @@ function createAddListBox(onCreateList) {
       await onCreateList(listName);
     } finally {
       addButton.disabled = false;
-      addButton.textContent = 'Add List';
+      addButton.textContent = 'Add list';
     }
   });
 
