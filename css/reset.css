@@ -1,0 +1,37 @@
+/* Reset default browser spacing and box sizing */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Fill full page height */
+html,
+body {
+  height: 100%;
+}
+
+/* Set base font and vertical page layout */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Remove default bullet points from lists */
+ul,
+ol {
+  list-style: none;
+}
+
+/* Match button and input fonts with the page */
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
