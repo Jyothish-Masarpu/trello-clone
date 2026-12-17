@@ -1,0 +1,87 @@
+/* Page background and default light text for Trello dark theme */
+body {
+  background-color: #1d2125;
+  color: #b6c2cf;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Hide inactive elements */
+.hidden {
+  display: none;
+}
+
+/* Top translucent header bar over board background */
+.app-header {
+  background-color: rgba(0, 0, 0, 0.38);
+  backdrop-filter: blur(6px);
+  color: #ffffff;
+  padding: 0.75rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.board-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+/* Common button style */
+.button {
+  border: 0.0625rem solid transparent;
+  border-radius: 0.35rem;
+  padding: 0.45rem 0.85rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    background-color 0.15s ease,
+    color 0.15s ease;
+}
+
+.button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Trello blue primary button */
+.primary-button {
+  background-color: #579dff;
+  color: #1d2125;
+}
+
+.primary-button:hover {
+  background-color: #85b8ff;
+}
+
+/* Secondary subtle button */
+.secondary-button {
+  background-color: transparent;
+  color: #9fadbc;
+}
+
+.secondary-button:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+}
+
+/* Subtle delete / archive button */
+.delete-button {
+  background-color: rgba(255, 255, 255, 0.08);
+  color: #b6c2cf;
+}
+
+.delete-button:hover {
+  background-color: #ae2e24;
+  color: #ffffff;
+}
+
+/* Smaller button size for list, card, and modal controls */
+.small-button {
+  padding: 0.25rem 0.55rem;
+  font-size: 0.8rem;
+}
