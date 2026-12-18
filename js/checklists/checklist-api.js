@@ -2,7 +2,17 @@ import { trelloRequest } from '../api/trello-request.js';
 
 // Fetch all checklists and their items for one card
 export async function getCardChecklists(cardId) {
-  return trelloRequest(`/cards/${cardId}/checklists`);
+  const checklists = await trelloRequest(`/cards/${cardId}/checklists`);
+
+  checklists.sort((a, b) => a.pos - b.pos);
+
+  checklists.forEach((checklist) => {
+    if (checklist.checkItems) {
+      checklist.checkItems.sort((a, b) => a.pos - b.pos);
+    }
+  });
+
+  return checklists;
 }
 
 // Create a new checklist on a card
