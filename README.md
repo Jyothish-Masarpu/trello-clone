@@ -95,7 +95,7 @@ trello-clone/
 1. Clone the repository:
 
 ```bash
-git clone https://gitlab.com/mountblue/39.3/jyothish/trello-clone.git
+git clone https://github.com/Jyothish-Masarpu/trello-clone.git
 ```
 
 2. Navigate to the project folder:
